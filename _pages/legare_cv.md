@@ -165,6 +165,7 @@ Bhat, A., Peters, M., **Legare, T.M.**, Fuller, R.C. 2025. *Species delimitation
 **Legare, T.M.** 2026. *Correlation* IB 517 Analysis of Biological Data in R, University of Illinois Urbana-Champaign.
 
 **Legare, T.M.** 2024. *Speciation in Fishes.* Ichthyology IB 463, University of Illinois Urbana-Champaign.
+
 ---
 
 ## Honors, Awards & Fellowships
