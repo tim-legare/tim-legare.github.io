@@ -138,7 +138,7 @@ Current Research Projects:
 
 ---
 
-## Posters and Presentations
+## Presentations
 
 ### Posters
 
@@ -150,7 +150,7 @@ Bhat, A., Peters, M., **Legare, T.M.**, Fuller, R.C. 2025. *Species delimitation
 
 **Legare, T.M.**, Roden, O., Fuller, R.C. 2025. *The effects of population and temperature on egg survival and larval growth in bluefin killifish: implications for climate change.* GEEB Symposium, University of Illinois Urbana-Champaign.
 
-### Oral Presentations
+### Presentations
 
 **Legare, T.M.** 2026. *Invasion, hybridization, and speciation.* Champaign Area Fish Enthusiasts (CAFÉ), Urbana, Illinois.
 
@@ -158,13 +158,21 @@ Bhat, A., Peters, M., **Legare, T.M.**, Fuller, R.C. 2025. *Species delimitation
 
 **Legare, T.M.** 2025. *Finding Hybrids.* Champaign Central High School Ecology Club, Champaign, Illinois.
 
-**Legare, T.M.** 2024. *Speciation in Fishes.* Ichthyology IB 463, University of Illinois Urbana-Champaign.
-
 **Legare, T.M.** 2024. *Effects of salinity on predator sensory cue perception in Eastern Mosquitofish (*Gambusia holbrooki*).* Archbold Research Symposium, Archbold Biological Research Station.
 
+### Guest Lectures
+
+**Legare, T.M.** 2026. *Correlation* IB 517 Analysis of Biological Data in R, University of Illinois Urbana-Champaign.
+
+**Legare, T.M.** 2024. *Speciation in Fishes.* Ichthyology IB 463, University of Illinois Urbana-Champaign.
 ---
 
 ## Honors, Awards & Fellowships
+
+<div style="display: flex; justify-content: space-between;">
+  <div>UIUC Graduate College Dissertation Travel Grant ($4,225)</div>
+  <div style="text-align: right;">2026</div>
+</div>
 
 <div style="display: flex; justify-content: space-between;">
   <div>Society for the Study of Evolution R.C. Lewontin Early Award ($2,500)</div>
@@ -271,7 +279,7 @@ Bhat, A., Peters, M., **Legare, T.M.**, Fuller, R.C. 2025. *Species delimitation
 
 **University of Illinois Urbana-Champaign**
 
-Luke Fernandez (2025), Greg Neppl (2025), Ash Chen (2025), Marie Peters (2025–2026), Anushka Bhat (2025–2026), Olivia Roden (2024), Jolene Blodgett (2025), Miranda Johnson (2025–present)
+Luke Fernandez (2025), Greg Neppl (2025), Ash Chen (2025), Marie Peters (2025–2026), Anushka Bhat (2025–2026), Olivia Roden (2024), Jolene Blodgett (2025), Miranda Johnson (2025), Adrian Volfson (2026), Samuel Zamudio (2026)
 
 ---
 
